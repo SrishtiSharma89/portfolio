@@ -10,7 +10,7 @@ export const profile = {
   phoneHref: '+9779849846925',
   github: 'https://github.com/SrishtiSharma89',
   linkedin: 'https://www.linkedin.com/in/srishti-sharma-a41171306/',
-  resume: '/Srishti-Sharma-CV.pdf',
+  resume: `${import.meta.env.BASE_URL}Srishti-Sharma-CV.pdf`,
   availability: 'Open to internships and junior developer opportunities',
   hero: {
     greeting: "Hi, I'm Srishti Sharma.",
